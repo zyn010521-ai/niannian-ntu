@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/nfturbo-admin/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-auth/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-auth/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-business/nfturbo-business-app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-business/nfturbo-business-chain/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-business/nfturbo-business-goods/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-business/nfturbo-business-inventory/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-business/nfturbo-business-notice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-business/nfturbo-business-order/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-business/nfturbo-business-pay/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-business/nfturbo-business-trade/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-business/nfturbo-business-user/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-business/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-check/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-base/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-cache/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-config/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-datasource/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-es/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-file/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-job/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-limiter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-lock/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-mq/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-order-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-prometheus/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-rpc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-sa-token/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-seata/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-skywalking/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-sms/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-tcc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/nfturbo-common-web/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/seate/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-config/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/nfturbo-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

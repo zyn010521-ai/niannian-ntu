@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.itnian.cn</groupId>
+        <artifactId>NFTurbo-nian</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>nfturbo-common</artifactId>
+    <packaging>pom</packaging>
+    <modules>
+        <module>nfturbo-common-order-client</module>
+        <module>nfturbo-common-prometheus</module>
+        <module>nfturbo-common-rpc</module>
+        <module>nfturbo-common-sa-token</module>
+        <module>nfturbo-common-seata</module>
+        <module>nfturbo-common-skywalking</module>
+        <module>nfturbo-common-sms</module>
+        <module>nfturbo-common-tcc</module>
+        <module>nfturbo-common-web</module>
+    </modules>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+</project>
